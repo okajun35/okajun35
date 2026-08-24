@@ -1,16 +1,46 @@
-## Hi there 👋
+Web、Python、AI支援開発、データ活用、業務システムなどを中心に開発しています。  
+個人活動では、舞台技術、ゲーム開発、電子出版、Python GUI、Webアプリ、AIプロトタイプ、酪農、保護猫アプリまで幅広く制作してきました。
 
-<!--
-**okajun35/okajun35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 現在関心のある領域
 
-Here are some ideas to get you started:
+- AI支援によるソフトウェア開発
+- Webアプリケーション設計
+- Python / FastAPI
+- データ可視化・意思決定支援
+- 開発ツール・自動化
+- 現場の業務やコンテンツをソフトウェアへ落とし込むこと
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 主なプロジェクト
+
+- **[matuge-change](https://github.com/okajun35/matuge-change)**  
+  生成AIで商品部分だけを保持・置換するための、Computer Visionと生成AIを組み合わせたHybrid CV Pipeline。
+
+- **[tokyo-budget-simulator](https://github.com/okajun35/tokyo-budget-simulator)**  
+  東京都の予算配分を操作しながら政策分野への理解を深め、公式の都民参加窓口へつなぐ予算シミュレーター。
+
+- **[Dairy Horizon](https://github.com/okajun35/dairy_horizon)**  
+  酪農現場における暑熱対策投資を比較・検討するための意思決定支援プロトタイプ。
+
+- **[ヒ・ト・ミ / hitomi](https://github.com/okajun35/hitomi)**  
+  2009年の舞台作品をもとに、2010年に吉里吉里2 / KAG3で制作したデジタルノベルのアーカイブ。
+
+## 登壇・技術発信
+
+- **[PyCon JP 2017「Kivyによるアプリケーション開発のすすめ」](https://github.com/okajun35/kivy_pyconjp2017)**
+- **[PyCon mini Shizuoka 2020「Pythonでデスクトップアプリを簡単に作る方法」](https://github.com/okajun35/for_pycon_shizu)**
+- PyCon mini Shizuoka 2026  
+  「AI主導でFastAPIのWebサービスを作るとき、人間が構造化すべき境界線」
+- Python GUI、Kivy、Computer Vision、AI支援開発などについて技術記事を執筆
+
+## 制作・技術活動アーカイブ
+
+2010年頃から、仕事とは別に個人・共同制作を継続しています。
+
+舞台映像、iPhone / Androidアプリ、電子書籍、ゲーム、舞台技術、Python、技術同人誌、カンファレンス登壇などの過去活動をしてきました
+
+## Links
+- [X @dario_okazaki](https://x.com/dario_okazaki)
+- [Zenn dario_okazaki](https://zenn.dev/dario_okazaki)
+- [Qitta @dario_okazaki](https://qiita.com/dario_okazaki)
+- [AWS Builder Center](https://builder.aws.com/community/@okazakijun?tab=articles)
+- [Dev Post](https://devpost.com/okajun35)
