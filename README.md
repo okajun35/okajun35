@@ -28,15 +28,14 @@ Web、Python、AI支援開発、データ活用、業務システムなどを中
 
 - **[PyCon JP 2017「Kivyによるアプリケーション開発のすすめ」](https://github.com/okajun35/kivy_pyconjp2017)**
 - **[PyCon mini Shizuoka 2020「Pythonでデスクトップアプリを簡単に作る方法」](https://github.com/okajun35/for_pycon_shizu)**
-- PyCon mini Shizuoka 2026  
-  「AI主導でFastAPIのWebサービスを作るとき、人間が構造化すべき境界線」
+- **[DjangoCongress JP 2023「Djangoを活用した酪農牛の遺伝子検査結果システムの開発と知見について」](https://www.docswell.com/s/8213884989/K1JWV7-2023-10-07-104047)**
+- **[PyCon mini Shizuoka 2026「AI主導でFastAPIのWebサービスを作るとき、人間が構造化すべき境界線」](https://speakerdeck.com/okajun35/aizhu-dao-defastapinowebsabisuwozuo-rutokini-ren-jian-gagou-zao-hua-subekijing-jie-xian)**
 - Python GUI、Kivy、Computer Vision、AI支援開発などについて技術記事を執筆
 
 ## 制作・技術活動アーカイブ
 
 2010年頃から、仕事とは別に個人・共同制作を継続しています。
-
-舞台映像、iPhone / Androidアプリ、電子書籍、ゲーム、舞台技術、Python、技術同人誌、カンファレンス登壇などの過去活動をしてきました
+舞台映像、iPhone / Androidアプリ、電子書籍、ゲーム、舞台技術、Python、技術同人誌、カンファレンス登壇などの過去活動をしてきました。
 
 ## Links
 - [X @dario_okazaki](https://x.com/dario_okazaki)
