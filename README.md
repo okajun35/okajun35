@@ -40,6 +40,6 @@ Web、Python、AI支援開発、データ活用、業務システムなどを中
 ## Links
 - [X @dario_okazaki](https://x.com/dario_okazaki)
 - [Zenn dario_okazaki](https://zenn.dev/dario_okazaki)
-- [Qitta @dario_okazaki](https://qiita.com/dario_okazaki)
+- [Qiita @dario_okazaki](https://qiita.com/dario_okazaki)
 - [AWS Builder Center](https://builder.aws.com/community/@okazakijun?tab=articles)
-- [Dev Post](https://devpost.com/okajun35)
+- [DevPost](https://devpost.com/okajun35)
