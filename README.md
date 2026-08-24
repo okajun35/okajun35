@@ -15,6 +15,9 @@ Web、Python、AI支援開発、データ活用、業務システムなどを中
 - **[matuge-change](https://github.com/okajun35/matuge-change)**  
   生成AIで商品部分だけを保持・置換するための、Computer Visionと生成AIを組み合わせたHybrid CV Pipeline。
 
+- **[VetVoice](https://builder.aws.com/content/3CCSUjikfoAp4JIENHdlfKBSt0b/aideas-finalist-vetvoice-turning-field-voice-memos-into-clinical-record-drafts)**<br>
+  大動物獣医師の現場音声メモをSOAP形式の診療記録案へ変換する業務支援Webアプリ。AWS 10,000 AIdeas Competitionのファイナリストに選出。
+
 - **[tokyo-budget-simulator](https://github.com/okajun35/tokyo-budget-simulator)**  
   東京都の予算配分を操作しながら政策分野への理解を深め、公式の都民参加窓口へつなぐ予算シミュレーター。
 
@@ -35,7 +38,9 @@ Web、Python、AI支援開発、データ活用、業務システムなどを中
 ## 制作・技術活動アーカイブ
 
 2010年頃から、仕事とは別に個人・共同制作を継続しています。
-舞台映像、iPhone / Androidアプリ、電子書籍、ゲーム、舞台技術、Python、技術同人誌、カンファレンス登壇などの過去活動をしてきました。
+舞台映像、iPhone / Androidアプリ、電子書籍、ゲーム、舞台技術、Python、技術同人誌、カンファレンス登壇などに取り組んできました。
+
+これまでの活動と担当内容は、[活動アーカイブ](activity_archive.md)に年代順でまとめています。
 
 ## Links
 - [X @dario_okazaki](https://x.com/dario_okazaki)
